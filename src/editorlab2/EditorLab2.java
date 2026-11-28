@@ -6,6 +6,7 @@ package editorlab2;
 
 import Modelo.Modelo;
 import IU.IU;
+import IU.VentanaPrincipal;
 import Creador.Creador;
 import Extras.ExportadorTXT;
 import Extras.ImportadorTXT;
@@ -27,7 +28,7 @@ public class EditorLab2 {
         ExportadorTXT exportador = new ExportadorTXT();
         ImportadorTXT importador = new ImportadorTXT();
         VisorHexadecimal visor = new VisorHexadecimal();
-        // TODO iniciar el editor.
+        VentanaPrincipal.iniciar();
     }
     
 }
